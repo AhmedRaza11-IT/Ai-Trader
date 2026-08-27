@@ -1,0 +1,25 @@
+Terminal 1 — Backend:
+
+powershell
+
+
+cd "c:\Users\Laurent Phil\Downloads\AI-Trader-main\service\server"
+python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+
+
+Terminal 2 — Frontend:
+
+powershell
+
+
+cd "c:\Users\Laurent Phil\Downloads\AI-Trader-main\service\frontend"
+npm run dev
+
+
+Optional — Background worker (price updates, settlements):
+
+powershell
+
+
+cd "c:\Users\Laurent Phil\Downloads\AI-Trader-main\service\server"
+python worker.py
